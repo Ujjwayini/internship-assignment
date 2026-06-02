@@ -1,0 +1,14 @@
+1.What is Git
+->Git is a distrubuted version control system used to track charges in source code
+2.why git is useful
+Git helps developers collaborate, track change,and manage project version efficiently.
+3.Different between git and git-hub?
+Git is a version control tool,while GitHub is a cloud platform for hosting git repositories
+
+Three git commands learned
+
+1. git init
+2. git add .
+3. git commit -m "message"
+
+
